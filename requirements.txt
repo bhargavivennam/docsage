@@ -1,0 +1,6 @@
+# Phase 1 dependencies — more get added as phases begin
+numpy>=1.26
+scikit-learn>=1.4
+pandas>=2.0
+matplotlib>=3.8
+requests>=2.31

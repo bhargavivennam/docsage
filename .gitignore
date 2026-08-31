@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+# fetched corpora and run logs stay out of git
+data/*
+!data/.gitkeep
+logs/
+
+# model checkpoints (phase 2+) are too big for git
+checkpoints/
+*.pt
